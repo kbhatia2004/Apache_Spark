@@ -1,1 +1,3 @@
 This is the new file for the documentation I am currently learning Git and Github so help me with that.
+
+This are the changes made byt he intern.
